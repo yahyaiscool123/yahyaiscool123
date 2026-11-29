@@ -17,7 +17,7 @@ Physics BSc student at the **University of Warwick**. I'm aiming for a career in
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![LaTeX](https://shields.io)
+![LaTeX]([https://shields.io](https://img.shields.io/badge/:badgeContent?style=flat&logo=latex&logoColor=blue&label=LaTeX)
 
 Also: py-cord (Discord bots)
  
