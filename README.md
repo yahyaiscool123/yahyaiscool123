@@ -21,8 +21,7 @@ Physics BSc student at the **University of Warwick**. I'm aiming for a career in
 Also: py-cord (Discord bots)
  
 ## 📚 Background
- 
-- **A-levels:** Mathematics (A\*), Physics (A), Chemistry (A)
+
 - **Interests:** medical physics, radiotherapy, particle physics, simulation
 ## 📊 GitHub stats
  
